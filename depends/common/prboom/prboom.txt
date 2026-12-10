@@ -1,1 +1,1 @@
-prboom https://github.com/libretro/libretro-prboom/archive/7f063bc48e8dbec03f6eb86709947997961eef38.tar.gz
+prboom https://github.com/libretro/libretro-prboom/archive/ab781e69a8bdb1e8b086df960b09a786f69850f1.tar.gz

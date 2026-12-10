@@ -27,23 +27,23 @@ msgstr "PrBoom, abbreviazione di \\\"Professor Boom\\\", è una versione del cla
 
 msgctxt "#30001"
 msgid "Internal resolution (Restart Required)"
-msgstr "Risoluzione interna (riavvio richiesto)"
+msgstr "Risoluzione interna (Riavvio richiesto)"
 
 msgctxt "#30002"
 msgid "Mouse Active When Using Gamepad"
-msgstr "Mouse attivo quando si usa un gamepad"
+msgstr "Mouse Attivo Quando Si Usano Gamepad"
 
 msgctxt "#30003"
 msgid "Look on Parent Folders for IWADs"
-msgstr "Cerca gli IWAD nelle cartelle superiori"
+msgstr "Cerca nelle cartelle genitori per gli IWAD"
 
 msgctxt "#30004"
 msgid "Rumble Effects"
-msgstr "Effetti di vibrazione"
+msgstr "Effetti Di Vibrazione"
 
 msgctxt "#30005"
 msgid "Analog Deadzone (Percent)"
-msgstr "Deadzone analogica (percentuale)"
+msgstr "Deadzone Analogica (Percentuale)"
 
 msgctxt "#30006"
 msgid "Wall Bullet Decals"
@@ -123,7 +123,7 @@ msgstr "8x"
 
 msgctxt "#30028"
 msgid "Allows you to use mouse inputs even when User 1's device type isn't set to 'RetroKeyboard/Mouse'."
-msgstr "Consente di usare gli input del mouse anche quando il tipo di dispositivo dell'utente 1 non è impostato su 'RetroKeyboard/Mouse'."
+msgstr "Consente di utilizzare gli input del mouse anche quando il tipo di dispositivo dell'utente 1 non è impostato su 'RetroKeyboard/Mouse'."
 
 msgctxt "#30029"
 msgid "Stamp scuff marks on walls where hitscan shots land. Off by default, matching ZDoom mods that do not request bullet decals; enable for the classic wall-chip marks."
@@ -135,7 +135,7 @@ msgstr "Dà alle luci puntiformi GLDEFS una pozza di luce verticale sui muri (pi
 
 msgctxt "#30031"
 msgid "Scans parent folders for IWADs. NOTE: You need to disable this if you want to run SIGIL."
-msgstr "Cerca gli IWAD nelle cartelle superiori. NOTA: per eseguire SIGIL bisogna disabilitare questa opzione."
+msgstr "Scansiona le cartelle genitore per IWADs. NOTA: È necessario disattivare questa opzione se si desidera eseguire SIGIL."
 
 msgctxt "#30032"
 msgid "Enables haptic feedback when using a rumble-equipped gamepad."
@@ -147,7 +147,7 @@ msgstr "Carica i dati dei WAD mappandoli in memoria invece di leggerli per inter
 
 msgctxt "#30034"
 msgid "Sets the deadzone of the gamepad analog sticks when the input device type is set to 'Gamepad Modern'."
-msgstr "Imposta la zona morta delle levette analogiche del gamepad quando il tipo di dispositivo di input è impostato su 'Gamepad Modern'."
+msgstr "Imposta la zona morta dei bastoncini analogici del gamepad quando il tipo di dispositivo di input è impostato su 'Gamepad Modern'."
 
 msgctxt "#30035"
 msgid "Forces a demo-compatibility level. 'Default' uses the engine's automatic choice. Set 'MBF21' to play MBF21 WADs that require complevel 21."
@@ -223,7 +223,7 @@ msgstr "24 bit (truecolor)"
 
 msgctxt "#30053"
 msgid "Configure the resolution. 'Auto' fills the display at its native size when the frontend reports it, and uses 320x200 when it does not."
-msgstr "Configura la risoluzione. 'Auto' riempie lo schermo alla sua dimensione nativa quando il frontend la comunica, e usa 320x200 quando non lo fa."
+msgstr "Configura la risoluzione."
 
 msgctxt "#30054"
 msgid "Auto (display size)"
@@ -272,3 +272,11 @@ msgstr "Auto (picco del display)"
 #~ msgctxt "#30000"
 #~ msgid "Settings"
 #~ msgstr "Impostazioni"
+
+#~ msgctxt "#30015"
+#~ msgid "Configure the resolution."
+#~ msgstr ""
+
+#~ msgctxt "#30023"
+#~ msgid "How far above SDR white self-illuminated content (muzzle flashes, plasma, rockets, explosions, powerups and brightmapped texels) is rendered when the Color Format is 30bits. Higher values glow harder. Only affects HDR10 output; ignored in 16- and 24-bit modes."
+#~ msgstr ""
