@@ -77,10 +77,6 @@ msgctxt "#30014"
 msgid "Sound Samplerate (Hint)"
 msgstr "Freqüència de mostreig del so (orientativa)"
 
-msgctxt "#30015"
-msgid "Configure the resolution."
-msgstr "Configura la resolució."
-
 msgctxt "#30016"
 msgid "Fill walls and floors/ceilings across several CPU threads. Scene traversal stays single-threaded and only the pixel filling is split, so the image is identical to the single-threaded renderer -- unlike the screenspace split used by other ports, this cannot split or drop a sprite at a thread boundary. Filling is the bulk of the frame at high internal resolutions, so the benefit grows with resolution; at 320x200 there is little to gain. 'Auto' uses up to 4 threads, which measured fastest and steadiest on a 16-core test system; higher counts spend more on handing out work than they save and vary more between runs. 8 is selectable if it suits your CPU."
 msgstr "Omple les parets i els terres/sostres amb diversos fils de la CPU. El recorregut de l'escena continua fent-se en un sol fil i només es divideix l'emplenament de píxels, de manera que la imatge és idèntica a la del renderitzador d'un sol fil; a diferència de la divisió per zones de la pantalla que fan servir altres adaptacions, això no pot partir ni fer desaparèixer un sprite al límit entre fils. L'emplenament és la major part del fotograma a resolucions internes altes, de manera que el benefici augmenta amb la resolució; a 320x200 s'hi guanya poc. «Automàtic» utilitza fins a 4 fils, que és el que ha resultat més ràpid i estable en un sistema de proves de 16 nuclis; amb més fils es gasta més a repartir la feina del que s'estalvia i els resultats varien més entre execucions. Es pot seleccionar 8 si s'adiu amb la vostra CPU."
@@ -108,10 +104,6 @@ msgstr "Profunditat de color de la sortida. «16 bits» és el renderitzador RGB
 msgctxt "#30022"
 msgid "30bits (HDR10)"
 msgstr "30 bits (HDR10)"
-
-msgctxt "#30023"
-msgid "How far above SDR white self-illuminated content (muzzle flashes, plasma, rockets, explosions, powerups and brightmapped texels) is rendered when the Color Format is 30bits. Higher values glow harder. Only affects HDR10 output; ignored in 16- and 24-bit modes."
-msgstr "Quant per sobre del blanc SDR es renderitza el contingut autoil·luminat (fogonades de les armes, plasma, coets, explosions, potenciadors i texels amb mapa de brillantor) quan el format de color és de 30 bits. Com més alt és el valor, més intensa és la lluentor. Només afecta la sortida HDR10; s'ignora en els modes de 16 i 24 bits."
 
 msgctxt "#30024"
 msgid "Off"
@@ -276,3 +268,11 @@ msgstr "Quant per sobre del blanc SDR es renderitza el contingut autoil·luminat
 msgctxt "#30064"
 msgid "Auto (display peak)"
 msgstr "Automàtic (pic de la pantalla)"
+
+#~ msgctxt "#30015"
+#~ msgid "Configure the resolution."
+#~ msgstr "Configura la resolució."
+
+#~ msgctxt "#30023"
+#~ msgid "How far above SDR white self-illuminated content (muzzle flashes, plasma, rockets, explosions, powerups and brightmapped texels) is rendered when the Color Format is 30bits. Higher values glow harder. Only affects HDR10 output; ignored in 16- and 24-bit modes."
+#~ msgstr "Quant per sobre del blanc SDR es renderitza el contingut autoil·luminat (fogonades de les armes, plasma, coets, explosions, potenciadors i texels amb mapa de brillantor) quan el format de color és de 30 bits. Com més alt és el valor, més intensa és la lluentor. Només afecta la sortida HDR10; s'ignora en els modes de 16 i 24 bits."

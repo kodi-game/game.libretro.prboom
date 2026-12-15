@@ -77,6 +77,10 @@ msgctxt "#30014"
 msgid "Sound Samplerate (Hint)"
 msgstr "Frequenza di campionamento audio (suggerimento)"
 
+msgctxt "#30015"
+msgid "Configure the resolution."
+msgstr ""
+
 msgctxt "#30016"
 msgid "Fill walls and floors/ceilings across several CPU threads. Scene traversal stays single-threaded and only the pixel filling is split, so the image is identical to the single-threaded renderer -- unlike the screenspace split used by other ports, this cannot split or drop a sprite at a thread boundary. Filling is the bulk of the frame at high internal resolutions, so the benefit grows with resolution; at 320x200 there is little to gain. 'Auto' uses up to 4 threads, which measured fastest and steadiest on a 16-core test system; higher counts spend more on handing out work than they save and vary more between runs. 8 is selectable if it suits your CPU."
 msgstr "Riempie muri e pavimenti/soffitti su più thread della CPU. L'attraversamento della scena resta a thread singolo e solo il riempimento dei pixel viene suddiviso, quindi l'immagine è identica a quella del renderer a thread singolo: a differenza della divisione nello spazio schermo usata da altri port, questo metodo non può spezzare o perdere uno sprite al confine tra thread. Il riempimento è la maggior parte del fotogramma alle risoluzioni interne elevate, perciò il beneficio cresce con la risoluzione; a 320x200 c'è poco da guadagnare. 'Auto' usa fino a 4 thread, risultati più veloci e stabili su un sistema di prova a 16 core; con più thread si spende di più nell'assegnare il lavoro di quanto si risparmi, con maggiore variabilità tra le esecuzioni. È selezionabile 8 se è adatto alla tua CPU."
@@ -104,6 +108,10 @@ msgstr "Profondità di colore in uscita. '16bits' è il classico renderer RGB565
 msgctxt "#30022"
 msgid "30bits (HDR10)"
 msgstr "30 bit (HDR10)"
+
+msgctxt "#30023"
+msgid "How far above SDR white self-illuminated content (muzzle flashes, plasma, rockets, explosions, powerups and brightmapped texels) is rendered when the Color Format is 30bits. Higher values glow harder. Only affects HDR10 output; ignored in 16- and 24-bit modes."
+msgstr ""
 
 msgctxt "#30024"
 msgid "Off"
