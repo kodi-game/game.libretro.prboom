@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: game.libretro.prboom\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-15 20:17+0000\n"
-"Last-Translator: Automatic translation add-on <noreply-addon-autotranslate@weblate.org>\n"
+"PO-Revision-Date: 2026-12-16 21:22+0000\n"
+"Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-prboom/it_it/>\n"
 "Language: it_it\n"
 "MIME-Version: 1.0\n"
@@ -23,7 +23,7 @@ msgstr "Doom (PrBoom)"
 
 msgctxt "Addon Description"
 msgid "PrBoom, short for \"Professor Boom\", is a version of the classic 3D shoot'em'up game Doom, originally written by id Software.[CR][CR]See the documentation for a list of required files."
-msgstr "PrBoom, abbreviazione di \\\"Professor Boom\\\", è una versione del classico sparatutto 3D Doom, scritto originariamente da id Software.[CR][CR]Consulta la documentazione per l'elenco dei file richiesti."
+msgstr "PrBoom, abbreviazione di \"Professor Boom\", è una versione del classico sparatutto 3D Doom, scritto originariamente da id Software.[CR][CR]Consulta la documentazione per l'elenco dei file richiesti."
 
 msgctxt "#30001"
 msgid "Internal resolution (Restart Required)"
@@ -31,19 +31,19 @@ msgstr "Risoluzione interna (Riavvio richiesto)"
 
 msgctxt "#30002"
 msgid "Mouse Active When Using Gamepad"
-msgstr "Mouse Attivo Quando Si Usano Gamepad"
+msgstr "Mouse attivo quando si usa il gamepad"
 
 msgctxt "#30003"
 msgid "Look on Parent Folders for IWADs"
-msgstr "Cerca nelle cartelle genitori per gli IWAD"
+msgstr "Cerca gli IWAD nelle cartelle superiori"
 
 msgctxt "#30004"
 msgid "Rumble Effects"
-msgstr "Effetti Di Vibrazione"
+msgstr "Effetti di vibrazione"
 
 msgctxt "#30005"
 msgid "Analog Deadzone (Percent)"
-msgstr "Deadzone Analogica (Percentuale)"
+msgstr "Zona morta analogica (percentuale)"
 
 msgctxt "#30006"
 msgid "Wall Bullet Decals"
@@ -71,7 +71,7 @@ msgstr "Attenuazione luce dinamica sui muri"
 
 msgctxt "#30013"
 msgid "Memory-Map WAD Files (Restart Required)"
-msgstr "Mappa in memoria i file WAD (riavvio richiesto)"
+msgstr "Mappatura in memoria dei file WAD (riavvio richiesto)"
 
 msgctxt "#30014"
 msgid "Sound Samplerate (Hint)"
@@ -83,11 +83,11 @@ msgstr "Configura la risoluzione."
 
 msgctxt "#30016"
 msgid "Fill walls and floors/ceilings across several CPU threads. Scene traversal stays single-threaded and only the pixel filling is split, so the image is identical to the single-threaded renderer -- unlike the screenspace split used by other ports, this cannot split or drop a sprite at a thread boundary. Filling is the bulk of the frame at high internal resolutions, so the benefit grows with resolution; at 320x200 there is little to gain. 'Auto' uses up to 4 threads, which measured fastest and steadiest on a 16-core test system; higher counts spend more on handing out work than they save and vary more between runs. 8 is selectable if it suits your CPU."
-msgstr "Riempie muri e pavimenti/soffitti su più thread della CPU. L'attraversamento della scena resta a thread singolo e solo il riempimento dei pixel viene suddiviso, quindi l'immagine è identica a quella del renderer a thread singolo: a differenza della divisione nello spazio schermo usata da altri port, questo metodo non può spezzare o perdere uno sprite al confine tra thread. Il riempimento è la maggior parte del fotogramma alle risoluzioni interne elevate, perciò il beneficio cresce con la risoluzione; a 320x200 c'è poco da guadagnare. 'Auto' usa fino a 4 thread, risultati più veloci e stabili su un sistema di prova a 16 core; con più thread si spende di più nell'assegnare il lavoro di quanto si risparmi, con maggiore variabilità tra le esecuzioni. È selezionabile 8 se è adatto alla tua CPU."
+msgstr "Riempie muri e pavimenti/soffitti su più thread della CPU. L'attraversamento della scena resta a thread singolo e solo il riempimento dei pixel viene suddiviso, quindi l'immagine è identica a quella del renderer a thread singolo: a differenza della divisione nello spazio schermo usata da altri port, questo metodo non può spezzare né perdere uno sprite al confine tra thread. Il riempimento è la parte più pesante del fotogramma alle risoluzioni interne elevate, perciò il beneficio cresce con la risoluzione; a 320x200 c'è poco da guadagnare. 'Auto' usa fino a 4 thread, che sono risultati i più veloci e stabili su un sistema di prova a 16 core; con più thread si spende più tempo ad assegnare il lavoro di quanto se ne risparmi, con maggiore variabilità tra le esecuzioni. È possibile selezionare 8 se è adatto alla tua CPU."
 
 msgctxt "#30017"
 msgid "Off (single-threaded)"
-msgstr "Disattivato (thread singolo)"
+msgstr "Off (single-threaded)"
 
 msgctxt "#30018"
 msgid "2 threads"
@@ -107,15 +107,15 @@ msgstr "Profondità di colore in uscita. '16bits' è il classico renderer RGB565
 
 msgctxt "#30022"
 msgid "30bits (HDR10)"
-msgstr "30 bit (HDR10)"
+msgstr "30bits (HDR10)"
 
 msgctxt "#30023"
 msgid "How far above SDR white self-illuminated content (muzzle flashes, plasma, rockets, explosions, powerups and brightmapped texels) is rendered when the Color Format is 30bits. Higher values glow harder. Only affects HDR10 output; ignored in 16- and 24-bit modes."
-msgstr ""
+msgstr "Di quanto sopra il bianco SDR viene renderizzato il contenuto autoilluminato (lampi di bocca da fuoco, plasma, razzi, esplosioni, potenziamenti e texel con brightmap) quando il formato colore è 30bits. Valori più alti brillano di più. Riguarda solo l'uscita HDR10; viene ignorata nelle modalità a 16 e 24 bit."
 
 msgctxt "#30024"
 msgid "Off"
-msgstr "Disattivato"
+msgstr "Off"
 
 msgctxt "#30025"
 msgid "2x"
@@ -131,11 +131,11 @@ msgstr "8x"
 
 msgctxt "#30028"
 msgid "Allows you to use mouse inputs even when User 1's device type isn't set to 'RetroKeyboard/Mouse'."
-msgstr "Consente di utilizzare gli input del mouse anche quando il tipo di dispositivo dell'utente 1 non è impostato su 'RetroKeyboard/Mouse'."
+msgstr "Consente di usare gli input del mouse anche quando il tipo di dispositivo dell'Utente 1 non è impostato su 'RetroKeyboard/Mouse'."
 
 msgctxt "#30029"
 msgid "Stamp scuff marks on walls where hitscan shots land. Off by default, matching ZDoom mods that do not request bullet decals; enable for the classic wall-chip marks."
-msgstr "Applica segni di usura sui muri dove atterrano i colpi hitscan. Disattivato per impostazione predefinita, in linea con le mod ZDoom che non richiedono decalcomanie dei proiettili; abilitalo per i classici segni di scheggiatura dei muri."
+msgstr "Applica segni di usura sui muri nei punti in cui atterrano i colpi hitscan. Disabilitata per impostazione predefinita, in linea con le mod ZDoom che non richiedono le decalcomanie dei proiettili; abilitala per i classici segni di scheggiatura sui muri."
 
 msgctxt "#30030"
 msgid "Give GLDEFS point lights a vertical light pool on walls (brightest at the light's height, fading up and down) instead of a single level per wall column. Off by default; the per-band shading is noticeably heavier on tall, close, heavily-lit walls."
@@ -143,11 +143,11 @@ msgstr "Dà alle luci puntiformi GLDEFS una pozza di luce verticale sui muri (pi
 
 msgctxt "#30031"
 msgid "Scans parent folders for IWADs. NOTE: You need to disable this if you want to run SIGIL."
-msgstr "Scansiona le cartelle genitore per IWADs. NOTA: È necessario disattivare questa opzione se si desidera eseguire SIGIL."
+msgstr "Cerca gli IWAD nelle cartelle superiori. NOTA: devi disabilitare questa opzione se vuoi eseguire SIGIL."
 
 msgctxt "#30032"
 msgid "Enables haptic feedback when using a rumble-equipped gamepad."
-msgstr "Abilita il feedback tattile quando si utilizza un gamepad dotato di vibrazione."
+msgstr "Abilita il feedback tattile quando si usa un gamepad dotato di vibrazione."
 
 msgctxt "#30033"
 msgid "Load WAD data by memory-mapping the file instead of reading it fully into RAM. Lowers memory use and speeds up loading of large WADs, since only the lumps actually used are paged in. Falls back to a normal read for archives, if mapping fails, or on builds without memory-mapping support. Leave disabled to perform all WAD file I/O up front at load time."
@@ -155,7 +155,7 @@ msgstr "Carica i dati dei WAD mappandoli in memoria invece di leggerli per inter
 
 msgctxt "#30034"
 msgid "Sets the deadzone of the gamepad analog sticks when the input device type is set to 'Gamepad Modern'."
-msgstr "Imposta la zona morta dei bastoncini analogici del gamepad quando il tipo di dispositivo di input è impostato su 'Gamepad Modern'."
+msgstr "Imposta la zona morta delle levette analogiche del gamepad quando il tipo di dispositivo di input è impostato su 'Gamepad Modern'."
 
 msgctxt "#30035"
 msgid "Forces a demo-compatibility level. 'Default' uses the engine's automatic choice. Set 'MBF21' to play MBF21 WADs that require complevel 21."
@@ -195,7 +195,7 @@ msgstr "Audio"
 
 msgctxt "#30044"
 msgid "Configure audio output, including the synthesis/output sample rate."
-msgstr "Configura l'uscita audio, compresa la frequenza di sintesi/uscita."
+msgstr "Configura l'uscita audio, compresa la frequenza di campionamento di sintesi/uscita."
 
 msgctxt "#30045"
 msgid "Audio output rate. prboom synthesizes MIDI and tracker music in real time, so it has no fixed native rate and can render directly at whichever rate you pick. Higher rates lower latency, push aliasing above the audible range, avoid the frontend resampler's low-pass smearing, and give the sound-effect and music-stream resamplers finer time resolution. 'Auto' queries the frontend's target rate and snaps to the nearest supported value."
@@ -227,11 +227,11 @@ msgstr "16bits"
 
 msgctxt "#30052"
 msgid "24bits (truecolor)"
-msgstr "24 bit (truecolor)"
+msgstr "24bits (truecolor)"
 
 msgctxt "#30053"
 msgid "Configure the resolution. 'Auto' fills the display at its native size when the frontend reports it, and uses 320x200 when it does not."
-msgstr "Configura la risoluzione."
+msgstr "Configura la risoluzione. 'Auto' riempie il display alla sua dimensione nativa quando il frontend la segnala e usa 320x200 quando non la segnala."
 
 msgctxt "#30054"
 msgid "Auto (display size)"
@@ -271,7 +271,7 @@ msgstr "2560x1600"
 
 msgctxt "#30063"
 msgid "How far above SDR white self-illuminated content (muzzle flashes, plasma, rockets, explosions, powerups and brightmapped texels) is rendered when the Color Format is 30bits. Higher values glow harder; highlights roll off smoothly toward the frontend's HDR peak instead of clipping. 'Auto' sets the boost from paper white and the peak so the brightest effects land just under the peak. Only affects HDR10 output; ignored in 16- and 24-bit modes."
-msgstr "Di quanto sopra il bianco SDR viene renderizzato il contenuto autoilluminato (lampi di bocca da fuoco, plasma, razzi, esplosioni, potenziamenti e texel con brightmap) quando il formato colore è 30 bit. Valori più alti brillano di più; le alte luci sfumano gradualmente verso il picco HDR del frontend invece di essere tagliate. 'Auto' imposta l'incremento a partire dal bianco carta e dal picco, in modo che gli effetti più luminosi si fermino appena sotto il picco. Riguarda solo l'uscita HDR10; ignorata nelle modalità a 16 e 24 bit."
+msgstr "Di quanto sopra il bianco SDR viene renderizzato il contenuto autoilluminato (lampi di bocca da fuoco, plasma, razzi, esplosioni, potenziamenti e texel con brightmap) quando il formato colore è 30bits. Valori più alti brillano di più; le alte luci sfumano gradualmente verso il picco HDR del frontend invece di essere tagliate. 'Auto' imposta l'incremento a partire dal bianco carta e dal picco, in modo che gli effetti più luminosi si fermino appena sotto il picco. Riguarda solo l'uscita HDR10; viene ignorata nelle modalità a 16 e 24 bit."
 
 msgctxt "#30064"
 msgid "Auto (display peak)"
