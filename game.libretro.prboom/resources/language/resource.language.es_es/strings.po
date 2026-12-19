@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.prboom\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-19 09:54+0000\n"
+"PO-Revision-Date: 2026-12-19 09:57+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-prboom/es_es/>\n"
 "Language: es_es\n"
@@ -23,15 +23,15 @@ msgstr "Doom (PrBoom)"
 
 msgctxt "Addon Description"
 msgid "PrBoom, short for \"Professor Boom\", is a version of the classic 3D shoot'em'up game Doom, originally written by id Software.[CR][CR]See the documentation for a list of required files."
-msgstr "PrBoom, abreviatura de \"Professor Boom\", es una versión del clásico juego de disparos en 3D Doom, escrito originalmente por id Software.[CR][CR]Consulta la documentación para ver la lista de archivos necesarios."
+msgstr "PrBoom, abreviatura de \"Professor Boom\", es una versión del clásico juego de disparos en 3D Doom, escrito originalmente por id Software.[CR][CR]La lista de archivos necesarios está en la documentación."
 
 msgctxt "#30001"
 msgid "Internal resolution (Restart Required)"
-msgstr "Resolución interna (Reinicio Requerido)"
+msgstr "Resolución interna (Requiere Reiniciar)"
 
 msgctxt "#30002"
 msgid "Mouse Active When Using Gamepad"
-msgstr "Ratón Activo mientras se utiliza el Gamepad"
+msgstr "Ratón Activo Mientras se Utiliza el Gamepad"
 
 msgctxt "#30003"
 msgid "Look on Parent Folders for IWADs"
@@ -39,7 +39,7 @@ msgstr "Buscar IWADs en las Carpetas Principales"
 
 msgctxt "#30004"
 msgid "Rumble Effects"
-msgstr "Vibración"
+msgstr "Efectos de Vibración"
 
 msgctxt "#30005"
 msgid "Analog Deadzone (Percent)"
@@ -47,11 +47,11 @@ msgstr "Zona Muerta Analógica (porcentaje)"
 
 msgctxt "#30006"
 msgid "Wall Bullet Decals"
-msgstr "Pegatinas de Impactos de Bala"
+msgstr "Marcas de Impactos de Bala en las Paredes"
 
 msgctxt "#30007"
 msgid "Compatibility Level (Restart Required)"
-msgstr "Nivel de Compatibilidad (Requiere Reinicio)"
+msgstr "Nivel de Compatibilidad (Requiere Reiniciar)"
 
 msgctxt "#30009"
 msgid "Threaded Rendering"
@@ -63,75 +63,75 @@ msgstr "Formato de Color (Requiere Reiniciar)"
 
 msgctxt "#30011"
 msgid "HDR Emissive Boost"
-msgstr "Mejora Emisiva HDR"
+msgstr "Intensificación Emisiva HDR"
 
 msgctxt "#30012"
 msgid "Dynamic Light Wall Falloff"
-msgstr "Atenuación Dinámica de Luz"
+msgstr "Atenuación de la Luz Dinámica en las Paredes"
 
 msgctxt "#30013"
 msgid "Memory-Map WAD Files (Restart Required)"
-msgstr "Archivos Memory-Map WAD (Requiere Reinicio)"
+msgstr "Mapear en Memoria los Archivos WAD (Requiere Reiniciar)"
 
 msgctxt "#30014"
 msgid "Sound Samplerate (Hint)"
-msgstr "Tasa de Muestra de Sonido (Consejo)"
+msgstr "Frecuencia de Muestreo del Sonido (Sugerencia)"
 
 msgctxt "#30016"
 msgid "Fill walls and floors/ceilings across several CPU threads. Scene traversal stays single-threaded and only the pixel filling is split, so the image is identical to the single-threaded renderer -- unlike the screenspace split used by other ports, this cannot split or drop a sprite at a thread boundary. Filling is the bulk of the frame at high internal resolutions, so the benefit grows with resolution; at 320x200 there is little to gain. 'Auto' uses up to 4 threads, which measured fastest and steadiest on a 16-core test system; higher counts spend more on handing out work than they save and vary more between runs. 8 is selectable if it suits your CPU."
-msgstr ""
+msgstr "Reparte el relleno de paredes y suelos/techos entre varios hilos de la CPU. El recorrido de la escena sigue en un solo hilo y solo se reparte el relleno de píxeles, por lo que la imagen es idéntica a la del renderizador de un solo hilo -- a diferencia de la división por zonas de pantalla de otras adaptaciones, no puede cortar ni perder un sprite en el límite entre hilos. El relleno ocupa la mayor parte del fotograma a resoluciones internas altas, así que la mejora crece con la resolución; a 320x200 apenas se gana nada. 'Automático' usa hasta 4 hilos, que fue lo más rápido y estable en un sistema de pruebas de 16 núcleos; con más hilos se pierde más en repartir el trabajo de lo que se ahorra y los resultados varían más entre ejecuciones. Se puede elegir 8 si conviene a la CPU."
 
 msgctxt "#30017"
 msgid "Off (single-threaded)"
-msgstr ""
+msgstr "Apagado (un solo hilo)"
 
 msgctxt "#30018"
 msgid "2 threads"
-msgstr ""
+msgstr "2 hilos"
 
 msgctxt "#30019"
 msgid "4 threads"
-msgstr ""
+msgstr "4 hilos"
 
 msgctxt "#30020"
 msgid "8 threads"
-msgstr ""
+msgstr "8 hilos"
 
 msgctxt "#30021"
 msgid "Output colour depth. '16bits' is the classic RGB565 renderer. '24bits' renders in full 8-bit-per-channel truecolor, which removes the banding the 16-bit light ramp introduces in distance shading and smooth gradients. '30bits' outputs true HDR10 -- PQ-encoded Rec.2020 at 10 bits per channel, carrying absolute luminance -- so emissive content can be rendered brighter than SDR white on an HDR display. It requires a frontend that presents HDR10 natively; otherwise the core falls back to 24bits automatically."
-msgstr ""
+msgstr "Profundidad de color de salida. '16bits' es el renderizador clásico RGB565. '24bits' renderiza en color verdadero completo de 8 bits por canal, lo que elimina el bandeado que introduce la rampa de luz de 16 bits en el sombreado por distancia y en los degradados suaves. '30bits' genera HDR10 real -- Rec.2020 codificado en PQ a 10 bits por canal, con luminancia absoluta -- para que el contenido emisivo pueda verse más brillante que el blanco SDR en una pantalla HDR. Requiere un frontend que presente HDR10 de forma nativa; si no, el núcleo vuelve automáticamente a 24bits."
 
 msgctxt "#30022"
 msgid "30bits (HDR10)"
-msgstr ""
+msgstr "30bits (HDR10)"
 
 msgctxt "#30024"
 msgid "Off"
-msgstr ""
+msgstr "Apagado"
 
 msgctxt "#30025"
 msgid "2x"
-msgstr ""
+msgstr "2x"
 
 msgctxt "#30026"
 msgid "4x"
-msgstr ""
+msgstr "4x"
 
 msgctxt "#30027"
 msgid "8x"
-msgstr ""
+msgstr "8x"
 
 msgctxt "#30028"
 msgid "Allows you to use mouse inputs even when User 1's device type isn't set to 'RetroKeyboard/Mouse'."
-msgstr "Permite usar los controles del ratón aunque el dispositivo de entrada del usuario 1 no esté configurado como «RetroKeyboard/Ratón»."
+msgstr "Permite usar el ratón aunque el tipo de dispositivo del usuario 1 no esté en 'RetroKeyboard/Ratón'."
 
 msgctxt "#30029"
 msgid "Stamp scuff marks on walls where hitscan shots land. Off by default, matching ZDoom mods that do not request bullet decals; enable for the classic wall-chip marks."
-msgstr ""
+msgstr "Deja marcas en las paredes donde impactan los disparos instantáneos. Desactivado por defecto, como en los mods de ZDoom que no piden marcas de bala; activar para las clásicas marcas de desconchado en las paredes."
 
 msgctxt "#30030"
 msgid "Give GLDEFS point lights a vertical light pool on walls (brightest at the light's height, fading up and down) instead of a single level per wall column. Off by default; the per-band shading is noticeably heavier on tall, close, heavily-lit walls."
-msgstr ""
+msgstr "Da a las luces puntuales de GLDEFS un foco de luz vertical en las paredes (más brillante a la altura de la luz y atenuándose hacia arriba y hacia abajo) en lugar de un único nivel por columna de pared. Desactivado por defecto; el sombreado por franjas es bastante más costoso en paredes altas, cercanas y muy iluminadas."
 
 msgctxt "#30031"
 msgid "Scans parent folders for IWADs. NOTE: You need to disable this if you want to run SIGIL."
@@ -143,43 +143,43 @@ msgstr "Activa la respuesta háptica al utilizar un mando compatible con vibraci
 
 msgctxt "#30033"
 msgid "Load WAD data by memory-mapping the file instead of reading it fully into RAM. Lowers memory use and speeds up loading of large WADs, since only the lumps actually used are paged in. Falls back to a normal read for archives, if mapping fails, or on builds without memory-mapping support. Leave disabled to perform all WAD file I/O up front at load time."
-msgstr ""
+msgstr "Carga los datos WAD mapeando el archivo en memoria en lugar de leerlo entero en la RAM. Reduce el uso de memoria y acelera la carga de WAD grandes, ya que solo se cargan los lumps que se usan. Vuelve a la lectura normal con archivos comprimidos, si falla el mapeo o en compilaciones sin soporte de mapeo en memoria. Dejar desactivado para hacer toda la E/S de archivos WAD al principio, durante la carga."
 
 msgctxt "#30034"
 msgid "Sets the deadzone of the gamepad analog sticks when the input device type is set to 'Gamepad Modern'."
-msgstr "Establece la zona muerta de los sticks analógicos del mando en caso de seleccionar como dispositivo de entrada la opción «Mando moderno»."
+msgstr "Establece la zona muerta de los sticks analógicos del mando cuando el tipo de dispositivo de entrada está en 'Gamepad Modern'."
 
 msgctxt "#30035"
 msgid "Forces a demo-compatibility level. 'Default' uses the engine's automatic choice. Set 'MBF21' to play MBF21 WADs that require complevel 21."
-msgstr ""
+msgstr "Fuerza un nivel de compatibilidad de demos. 'Por defecto' usa la elección automática del motor. Seleccionar 'MBF21' para jugar a WAD MBF21 que requieren complevel 21."
 
 msgctxt "#30036"
 msgid "Default (Auto)"
-msgstr ""
+msgstr "Por defecto (Automático)"
 
 msgctxt "#30037"
 msgid "Ultimate Doom"
-msgstr ""
+msgstr "Ultimate Doom"
 
 msgctxt "#30038"
 msgid "Final Doom"
-msgstr ""
+msgstr "Final Doom"
 
 msgctxt "#30039"
 msgid "Boom"
-msgstr ""
+msgstr "Boom"
 
 msgctxt "#30040"
 msgid "MBF"
-msgstr ""
+msgstr "MBF"
 
 msgctxt "#30041"
 msgid "PrBoom latest"
-msgstr ""
+msgstr "Último de PrBoom"
 
 msgctxt "#30042"
 msgid "MBF21"
-msgstr ""
+msgstr "MBF21"
 
 msgctxt "#30043"
 msgid "Audio"
@@ -187,87 +187,87 @@ msgstr "Audio"
 
 msgctxt "#30044"
 msgid "Configure audio output, including the synthesis/output sample rate."
-msgstr ""
+msgstr "Configura la salida de audio, incluida la frecuencia de muestreo de síntesis/salida."
 
 msgctxt "#30045"
 msgid "Audio output rate. prboom synthesizes MIDI and tracker music in real time, so it has no fixed native rate and can render directly at whichever rate you pick. Higher rates lower latency, push aliasing above the audible range, avoid the frontend resampler's low-pass smearing, and give the sound-effect and music-stream resamplers finer time resolution. 'Auto' queries the frontend's target rate and snaps to the nearest supported value."
-msgstr ""
+msgstr "Frecuencia de salida de audio. prboom sintetiza la música MIDI y tracker en tiempo real, por lo que no tiene una frecuencia nativa fija y puede renderizar directamente a la frecuencia elegida. Las frecuencias más altas reducen la latencia, llevan el aliasing por encima del rango audible, evitan el emborronado del filtro de paso bajo del remuestreador del frontend y dan a los remuestreadores de efectos de sonido y de música una resolución temporal más fina. 'Automático' consulta la frecuencia objetivo del frontend y se ajusta al valor compatible más cercano."
 
 msgctxt "#30046"
 msgid "Auto"
-msgstr ""
+msgstr "Automático"
 
 msgctxt "#30047"
 msgid "32 kHz"
-msgstr ""
+msgstr "32 kHz"
 
 msgctxt "#30048"
 msgid "44 kHz"
-msgstr ""
+msgstr "44 kHz"
 
 msgctxt "#30049"
 msgid "48 kHz"
-msgstr ""
+msgstr "48 kHz"
 
 msgctxt "#30050"
 msgid "96 kHz"
-msgstr ""
+msgstr "96 kHz"
 
 msgctxt "#30051"
 msgid "16bits"
-msgstr ""
+msgstr "16bits"
 
 msgctxt "#30052"
 msgid "24bits (truecolor)"
-msgstr ""
+msgstr "24bits (color verdadero)"
 
 msgctxt "#30053"
 msgid "Configure the resolution. 'Auto' fills the display at its native size when the frontend reports it, and uses 320x200 when it does not."
-msgstr "Cambia la resolución."
+msgstr "Configura la resolución. 'Automático' llena la pantalla a su tamaño nativo cuando el frontend lo indica, y usa 320x200 cuando no."
 
 msgctxt "#30054"
 msgid "Auto (display size)"
-msgstr ""
+msgstr "Automático (tamaño de pantalla)"
 
 msgctxt "#30055"
 msgid "320x200"
-msgstr ""
+msgstr "320x200"
 
 msgctxt "#30056"
 msgid "640x400"
-msgstr ""
+msgstr "640x400"
 
 msgctxt "#30057"
 msgid "960x600"
-msgstr ""
+msgstr "960x600"
 
 msgctxt "#30058"
 msgid "1280x800"
-msgstr ""
+msgstr "1280x800"
 
 msgctxt "#30059"
 msgid "1600x1000"
-msgstr ""
+msgstr "1600x1000"
 
 msgctxt "#30060"
 msgid "1920x1200"
-msgstr ""
+msgstr "1920x1200"
 
 msgctxt "#30061"
 msgid "2240x1400"
-msgstr ""
+msgstr "2240x1400"
 
 msgctxt "#30062"
 msgid "2560x1600"
-msgstr ""
+msgstr "2560x1600"
 
 msgctxt "#30063"
 msgid "How far above SDR white self-illuminated content (muzzle flashes, plasma, rockets, explosions, powerups and brightmapped texels) is rendered when the Color Format is 30bits. Higher values glow harder; highlights roll off smoothly toward the frontend's HDR peak instead of clipping. 'Auto' sets the boost from paper white and the peak so the brightest effects land just under the peak. Only affects HDR10 output; ignored in 16- and 24-bit modes."
-msgstr ""
+msgstr "Cuánto por encima del blanco SDR se renderiza el contenido autoiluminado (fogonazos, plasma, cohetes, explosiones, potenciadores y téxeles con brightmap) cuando el Formato de Color es 30bits. Los valores más altos brillan más; las luces altas se atenúan suavemente hacia el pico HDR del frontend en lugar de recortarse. 'Automático' calcula la intensificación a partir del blanco de papel y el pico para que los efectos más brillantes queden justo por debajo del pico. Solo afecta a la salida HDR10; se ignora en los modos de 16 y 24 bits."
 
 msgctxt "#30064"
 msgid "Auto (display peak)"
-msgstr ""
+msgstr "Automático (pico de la pantalla)"
 
 #~ msgctxt "#30015"
 #~ msgid "Configure the resolution."
